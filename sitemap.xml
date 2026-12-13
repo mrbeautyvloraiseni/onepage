@@ -1,7 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.mrbeauty.ch/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/mr-beauty-logo.svg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/Colorful-french-nails.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/Professionelle%20Manik%C3%BCre%20im%20Beauty-Salon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/french-nails-nude-weiss-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-nude-braun-blumen.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-schwarz-nude-nailart.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/rote-gelnaegel-design-herz.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/nude-gelnaegel-rosa-alltag.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/french-naegel-weiss-design.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-babyblau-glitzer-design.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/nageldesign-bordeaux-weiss-nailart-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-olivgruen-french-punkte-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-french-schwarze-punkte-nageldesign-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-leopard-french-nageldesign-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-bordeaux-french-glamour-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-schwarz-hochglanz-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-rosa-chrom-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/mr-beauty-regensdorf-eingang-1-stock.webp</image:loc>
+    </image:image>
   </url>
 </urlset>
