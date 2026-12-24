@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.mrbeauty.ch/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://www.mrbeauty.ch/images/mr-beauty-logo.svg</image:loc>
     </image:image>
@@ -63,6 +63,9 @@
     </image:image>
     <image:image>
       <image:loc>https://www.mrbeauty.ch/images/gelnaegel-winter-rot-weiss-schneeflocken-mr-beauty-regensdorf.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.mrbeauty.ch/images/gelnaegel-kirschrot-mr-beauty-regensdorf.webp</image:loc>
     </image:image>
   </url>
 </urlset>
